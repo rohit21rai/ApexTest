@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MvcTestApplication", "MvcTestApplication\MvcTestApplication.csproj", "{634FF170-5691-4CDF-BB74-95045E332DCD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MvcTestApplication.Tests", "MvcTestApplication.Tests\MvcTestApplication.Tests.csproj", "{1CFE2B22-D1B6-4401-8BC4-DC818042AAB7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{634FF170-5691-4CDF-BB74-95045E332DCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{634FF170-5691-4CDF-BB74-95045E332DCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{634FF170-5691-4CDF-BB74-95045E332DCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{634FF170-5691-4CDF-BB74-95045E332DCD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1CFE2B22-D1B6-4401-8BC4-DC818042AAB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1CFE2B22-D1B6-4401-8BC4-DC818042AAB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1CFE2B22-D1B6-4401-8BC4-DC818042AAB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1CFE2B22-D1B6-4401-8BC4-DC818042AAB7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
